@@ -37,6 +37,9 @@ array([[2, 0, 1],
 
 
 # 数値計算のチュートリアル
+
+**以下編集中**
+
 ０からLorenz eq.とGray-Scott modelをシミュレーションできるようになるまで。
 
 説明するべき内容
@@ -48,8 +51,4 @@ array([[2, 0, 1],
 
 ## 微分方程式
 
-$x+y=0$
-
-```math
-test
-```
+![](http://mathurl.com/mshdhew.png)
