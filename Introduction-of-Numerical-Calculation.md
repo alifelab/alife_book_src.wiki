@@ -12,6 +12,10 @@
 - 拡散方程式
 - 拡散方程式の１次解法
 
+## ロジスティック方程式
+
+![](http://mathurl.com/mq62uru.png)
+
 ## 拡散方程式
 
 ![](http://mathurl.com/n387abh.png)
