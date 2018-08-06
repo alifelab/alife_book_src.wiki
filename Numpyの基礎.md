@@ -1,4 +1,6 @@
-# Python プログラミングの必要知識
+# Numpyの基礎
+
+http://www.numpy.org/
 
 ## 行列の生成
 
