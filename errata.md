@@ -2,7 +2,9 @@
 
 下記の誤りがありました。お詫びして訂正いたします。
 
-ここに記載されていない本文中の誤字脱字を発見された方は、<a href="https://docs.google.com/forms/d/e/1FAIpQLSfs1HIj0u--U7MT0niQl3YRN95Jlg0vXzcg9FlDD-kc_1JNsQ/viewform" target="_blank">正誤表入力フォーム</a>よりご報告頂ければ大変幸いです。
+ここに記載されていない本文中の誤字脱字を発見された方は、
+[正誤表入力フォーム](https://docs.google.com/forms/d/e/1FAIpQLSfs1HIj0u--U7MT0niQl3YRN95Jlg0vXzcg9FlDD-kc_1JNsQ/viewform)
+よりご報告頂ければ大変幸いです。
 
 ---
 
